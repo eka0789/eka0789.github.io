@@ -6,6 +6,10 @@ Portfolio dan dokumen lamaran **Eka Prasetyo** untuk posisi **AI Engineer** di M
 - **CV siap cetak:** https://eka0789.github.io/muat-ai-engineer-application/cv.html
 - **Surat lamaran (English / Bahasa Indonesia):** https://eka0789.github.io/muat-ai-engineer-application/cover-letter.html
 
+## Lokasi sumber
+
+Halaman ini disajikan oleh GitHub Pages dari folder [`muat-ai-engineer-application/`](https://github.com/eka0789/eka0789.github.io/tree/master/muat-ai-engineer-application) di repositori `eka0789/eka0789.github.io`. Semua berkas ada di folder tersebut; tidak ada dependensi ke folder lain.
+
 ## Isi repositori
 
 | File | Isi |
