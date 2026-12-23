@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eka Prasetyo — AI Engineer untuk MUAT Cargo &amp; Logistic</title>
+<meta name="description" content="Lamaran AI Engineer untuk PT. MUAT LOGISTIK INDONESIA: alur AI yang memahami cara kerja tim logistik, memvalidasi setiap output dengan Pydantic, dan meminta persetujuan manusia sebelum aksi berisiko. Bukti dari proyek publik: Angkut, ForgeSight AI, DevFlow AI, MeetWise AI." />
+<meta name="author" content="Eka Prasetyo" />
+<meta name="theme-color" content="#14181b" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Eka Prasetyo — AI Engineer untuk MUAT Cargo &amp; Logistic" />
+<meta property="og:description" content="AI yang bekerja di lapangan, bukan cuma di demo. Portfolio dan lamaran AI Engineer untuk PT. MUAT LOGISTIK INDONESIA." />
+<meta property="og:url" content="https://eka0789.github.io/muat-ai-engineer-application/" />
+<meta property="og:image" content="https://eka0789.github.io/muat-ai-engineer-application/assets/og-cover.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/fonts.css" />
+<link rel="stylesheet" href="assets/site.css" />
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+
+<!-- ============ top bar ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot"></span>Lamaran AI Engineer &middot; <strong>PT. MUAT LOGISTIK INDONESIA</strong></span>
+    <span class="top-right">Eka Prasetyo &middot; Desember 2026</span>
+  </div>
+</div>
+
+<!-- ============ nav ============ -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Eka Prasetyo — kembali ke atas">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><path d="M10 46 C 22 18, 34 54, 44 24 S 52 22, 55 16" fill="none" stroke="#e8501a" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/><circle cx="11" cy="46" r="6" fill="#f4c95d"/><circle cx="54" cy="16" r="6" fill="#d9f27c"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Eka Prasetyo</span>
+        <span class="brand-role">AI Engineer &middot; Fullstack</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-controls="nav-links" aria-expanded="false"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#kecocokan">Kecocokan</a></li>
+      <li><a href="#bukti">Bukti kerja</a></li>
+      <li><a href="#cara-kerja">Cara kerja</a></li>
+      <li><a href="#rencana">30&ndash;60&ndash;90</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+      <li><a class="nav-cta" href="cv.html">Unduh CV</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ hero ============ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="tag">Untuk tim MUAT</span> AI Engineer &middot; Jakarta Barat</span>
+      <h1 class="display">
+        <span class="line">AI yang bekerja</span>
+        <span class="line">di lapangan,</span>
+        <span class="line"><em class="serif">bukan cuma di demo.</em></span>
+      </h1>
+      <p class="lead">Saya <strong>Eka Prasetyo</strong>, fullstack &amp; AI engineer. Saya membangun fitur AI yang masuk ke alur kerja nyata: memahami masalah user, menghubungkan LLM ke backend dan aturan bisnis, <strong>memvalidasi setiap output</strong>, lalu meminta persetujuan manusia sebelum uang, pesanan, atau pesan keluar.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#bukti">Lihat bukti kerja
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 2v12M3.5 9.5 8 14l4.5-4.5"/></svg>
+        </a>
+        <a class="btn btn-outline" href="mailto:eka0789@gmail.com?subject=AI%20Engineer%20%E2%80%94%20Eka%20Prasetyo">Ngobrol dengan saya</a>
+        <a class="btn btn-outline" href="cv.html">CV &middot; PDF</a>
+      </div>
+      <div class="hero-facts" aria-label="Ringkasan singkat">
+        <div class="fact"><b>70+ repo</b><span>GitHub &middot; publik &amp; privat</span></div>
+        <div class="fact"><b>11 proyek</b><span>publik, ditautkan di halaman ini</span></div>
+        <div class="fact"><b>ID / EN</b><span>bahasa kerja</span></div>
+      </div>
+    </div>
+
+    <!-- interactive approval demo -->
+    <aside class="demo" id="demo" data-state="idle" aria-label="Simulasi alur order dengan persetujuan manusia">
+      <div class="demo-top">
+        <span class="win"><i></i>order-intake.agent</span>
+        <span class="sim">Simulasi</span>
+      </div>
+      <div class="demo-screen">
+        <div class="bubble">
+          <small>Pesan pelanggan &middot; WhatsApp</small>
+          Butuh kirim 12 koli ke Bandung besok pagi, COD.
+        </div>
+        <div class="demo-label">Output LLM &middot; divalidasi Pydantic</div>
+<pre class="json"><span class="p">{</span>
+  <span class="k">"jumlah_koli"</span>: <span class="v">12</span>,
+  <span class="k">"tujuan"</span>: <span class="v">"Bandung"</span>,
+  <span class="k">"layanan"</span>: <span class="v">"COD"</span>,
+  <span class="k">"kirim"</span>: <span class="v">"besok pagi"</span>,
+  <span class="k">"valid"</span>: <span class="ok">true</span>
+<span class="p">}</span></pre>
+        <div class="gate">
+          <div class="gate-head">
+            <span class="lock" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg></span>
+            <span>Menunggu persetujuan manusia<small>Aksi berisiko: membuat pesanan dan komitmen COD.</small></span>
+          </div>
+          <div class="gate-buttons">
+            <button class="mini mini-approve" type="button" data-approve>Setujui &amp; buat pesanan</button>
+            <button class="mini mini-reject" type="button" data-reject>Tolak</button>
+          </div>
+          <div class="gate-result" role="status" aria-live="polite">Belum ada aksi yang dijalankan.</div>
+        </div>
+      </div>
+      <p class="demo-foot">Ilustrasi pola human-in-the-loop. Bukan output model sungguhan. Coba klik Setujui atau Tolak.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ stack strip ============ -->
+<div class="stack-strip" aria-hidden="true">
+  <div class="stack-track">
+    <div class="stack-group">
+      <span>Python</span><i></i><span>FastAPI</span><i></i><span>Pydantic</span><i></i><span>PostgreSQL + pgvector</span><i></i><span>LangGraph-style state graph</span><i></i><span>Human-in-the-loop</span><i></i><span>RAG</span><i></i><span>Docker</span><i></i><span>Go</span><i></i><span>Flutter</span><i></i>
+    </div>
+    <div class="stack-group">
+      <span>Python</span><i></i><span>FastAPI</span><i></i><span>Pydantic</span><i></i><span>PostgreSQL + pgvector</span><i></i><span>LangGraph-style state graph</span><i></i><span>Human-in-the-loop</span><i></i><span>RAG</span><i></i><span>Docker</span><i></i><span>Go</span><i></i><span>Flutter</span><i></i>
+    </div>
+  </div>
+</div>
+
+<!-- ============ fit ============ -->
+<section class="section" id="kecocokan">
+  <div class="wrap">
+    <div class="section-head split reveal">
+      <div>
+        <span class="kicker">01 &mdash; Kecocokan dengan lowongan</span>
+        <h2 class="h2">Yang MUAT cari, dan apa yang sudah bisa dicek di repo saya.</h2>
+        <p class="section-lead">Setiap poin utama lowongan AI Engineer saya petakan ke proyek publik. Yang sudah terbukti saya tunjukkan tautannya; yang belum ada buktinya saya tandai jujur, bukan diklaim.</p>
+      </div>
+      <p class="head-note"><b>Cara membaca:</b> semua tautan biru mengarah ke repositori publik di <b>github.com/eka0789</b>. Tidak ada angka dampak yang dikarang di halaman ini.</p>
+    </div>
+
+    <table class="fit reveal">
+      <thead>
+        <tr>
+          <th scope="col">Kebutuhan di lowongan</th>
+          <th scope="col">Bukti di proyek publik</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">Fitur AI yang benar-benar dikirim ke produk, bukan sekadar demo</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/NARA">NARA</a> &amp; <a href="https://github.com/eka0789/nara-voice">NARA Voice</a> (asisten suara Android, NLU dwibahasa offline, 93 tes), <a href="https://github.com/eka0789/FluentlyAI">FluentlyAI</a> (aplikasi latihan speaking dengan rilis APK), <a href="https://github.com/eka0789/angkut">Angkut</a> (asisten AI di dalam alur operasional logistik).</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-green">Rilis publik</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">Python, FastAPI, Pydantic untuk API fitur AI</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/forgesight-ai">ForgeSight AI</a> (FastAPI + Pydantic structured tools), <a href="https://github.com/eka0789/meetwise-ai">MeetWise AI</a> (FastAPI + skema Pydantic), <a href="https://github.com/eka0789/be-ai-project">be-ai-project</a> (FastAPI + Celery + ChromaDB), <a href="https://github.com/eka0789/industrialvision-ai-platform">IndustrialVision AI</a> (FastAPI, 235 tes).</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-green">Terpakai di kode</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">LangGraph atau framework agent sejenis</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/forgesight-ai">ForgeSight AI</a>: operations agent 8 tools dengan state graph bergaya LangGraph, Pydantic tools, approval gate, dan audit trail. <a href="https://github.com/eka0789/devflow-ai">DevFlow AI</a>: 7 agen perencanaan multi-step. <a href="https://github.com/eka0789/customer-support-platform">SupportAI</a>: spesifikasi teknis LangGraph 0.2.45 + FastAPI.</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-amber">Pola sejenis, siap LangGraph</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">Output LLM terstruktur &amp; tervalidasi sebelum menyentuh user atau database</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/forgesight-ai">ForgeSight</a>: setiap tool punya skema Pydantic. <a href="https://github.com/eka0789/meetwise-ai">MeetWise</a>: skema ringkasan &amp; rapat. <a href="https://github.com/eka0789/devflow-ai">DevFlow</a>: proposal agen selalu tersimpan sebagai draft. <a href="https://github.com/eka0789/nara-voice">NARA Voice</a>: risk engine untuk aksi berisiko tinggi.</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-green">Terbukti di kode</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">Gerbang persetujuan manusia untuk aksi berisiko: order, pembayaran, pesan keluar</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/forgesight-ai">ForgeSight</a>: maintenance request menunggu persetujuan manusia. <a href="https://github.com/eka0789/devflow-ai">DevFlow</a>: pull request dibuat sebagai draft dan merge butuh konfirmasi eksplisit. <a href="https://github.com/eka0789/nara-voice">NARA Voice</a>: konfirmasi dulu sebelum aksi risiko tinggi.</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-green">Terbukti di kode</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">Backend: REST API, PostgreSQL, Git, Docker, deploy ke cloud</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/forgesight-ai">ForgeSight</a>: PostgreSQL + pgvector, Redis, MinIO, Docker Compose, Prometheus/Grafana. <a href="https://github.com/eka0789/industrialvision-ai-platform">IndustrialVision</a>: PostgreSQL 16, Docker. <a href="https://github.com/eka0789/angkut">Angkut</a>: Docker Compose + CI. <a href="https://github.com/eka0789/localdeploy">LocalDeploy</a>: Docker, Traefik, tunnel Cloudflare.</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-green">Terpakai di proyek</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">RAG &amp; vector database (nice-to-have)</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/forgesight-ai">ForgeSight Knowledge AI</a>: hybrid search vektor + keyword (RRF), jawaban dengan sitasi, pertahanan prompt injection. <a href="https://github.com/eka0789/meetwise-ai">MeetWise AI</a>: Supabase pgvector untuk ringkasan rapat.</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-green">Terbukti di kode</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">Konteks domain logistik</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev"><a href="https://github.com/eka0789/angkut">Angkut</a>: pengiriman multi-kurir, COD &amp; buku besar, inventori multi-gudang, lacak publik, dan asisten AI yang menjawab dari data organisasi sendiri.</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-green">Domain yang sama</span></td>
+        </tr>
+        <tr>
+          <td data-label="Kebutuhan di lowongan"><div class="fit-need">Nice-to-have: fine-tuning LoRA/QLoRA, model open-source di GPU sendiri, Langfuse/LangSmith, OCR dokumen</div></td>
+          <td data-label="Bukti di proyek publik" class="fit-ev">Belum ada bukti publik untuk poin-poin ini. Saya belum mengklaimnya. Ini area yang saya siap pelajari sambil mengirim fitur, dimulai dari evaluasi dan data yang sudah rapi.</td>
+          <td data-label="Status" class="fit-status"><span class="badge badge-grey">Belum saya klaim</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ work ============ -->
+<section class="section" id="bukti">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">02 &mdash; Bukti kerja</span>
+      <h2 class="h2">Proyek yang paling dekat dengan masalah MUAT.</h2>
+      <p class="section-lead">Dua studi kasus utama, lalu empat proyek pendukung. Semuanya publik dan bisa dibaca sendiri: kode, tes, arsitektur, dan keputusan desainnya.</p>
+    </div>
+
+    <div class="cases">
+      <!-- Angkut -->
+      <article class="case featured reveal">
+        <div class="case-visual">
+          <span class="case-no">Studi kasus 01 &middot; Logistik</span>
+          <svg viewBox="0 0 480 330" role="img" aria-label="Peta rute pengiriman dari Jakarta ke Bandung dengan penanda perjalanan aktif">
+            <rect x="18" y="18" width="444" height="294" rx="22" fill="rgba(6,26,22,.55)" stroke="rgba(255,255,255,.14)" />
+            <text x="42" y="54" font-family="'Cascadia Mono','SF Mono',Consolas,monospace" font-size="9.5" letter-spacing="2" fill="rgba(244,240,230,.6)">RUTE HARI INI</text>
+            <text x="438" y="54" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,monospace" font-size="9.5" letter-spacing="1.4" fill="#d9f27c">2 DARI 3 JALAN</text>
+            <path d="M74 238 C 132 122, 206 276, 274 182 S 352 108, 412 140" fill="none" stroke="rgba(244,201,93,.45)" stroke-width="2" stroke-dasharray="1 9" stroke-linecap="round" />
+            <path d="M74 238 C 132 122, 206 276, 274 182" fill="none" stroke="#d9f27c" stroke-width="4" stroke-linecap="round" />
+            <circle cx="74" cy="238" r="19" fill="rgba(217,242,124,.14)" />
+            <circle cx="74" cy="238" r="7" fill="#d9f27c" />
+            <circle cx="412" cy="140" r="19" fill="rgba(244,201,93,.16)" />
+            <circle cx="412" cy="140" r="7" fill="#f4c95d" />
+            <circle cx="274" cy="182" r="10" fill="#0d3029" stroke="#d9f27c" stroke-width="3" />
+            <g transform="translate(300 66)">
+              <rect width="138" height="32" rx="16" fill="#14181b" stroke="rgba(255,255,255,.16)" />
+              <circle cx="17" cy="16" r="4" fill="#f4c95d" />
+              <text x="28" y="19.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="10.5" font-weight="600" fill="#f4f0e6">Dalam perjalanan</text>
+            </g>
+            <text x="74" y="280" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="700" fill="#f4f0e6">JAKARTA</text>
+            <text x="74" y="295" text-anchor="middle" font-family="'Cascadia Mono','SF Mono',Consolas,monospace" font-size="8.5" letter-spacing="1.2" fill="rgba(244,240,230,.5)">ORIGIN</text>
+            <text x="412" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="700" fill="#f4f0e6">BANDUNG</text>
+            <text x="412" y="195" text-anchor="middle" font-family="'Cascadia Mono','SF Mono',Consolas,monospace" font-size="8.5" letter-spacing="1.2" fill="rgba(244,240,230,.5)">TUJUAN</text>
+          </svg>
+        </div>
+        <div class="case-body">
+          <span class="case-tag">Logistics OS &middot; AI assistant</span>
+          <h3>Angkut — Intelligent Logistics OS</h3>
+          <p class="case-intro">Platform agregasi logistik untuk bisnis Indonesia: pengiriman multi-kurir, COD &amp; buku besar, inventori multi-gudang, pelacakan publik, dan asisten AI yang menjawab dari data organisasi sendiri.</p>
+          <div class="case-rel">
+            <h4>Kenapa relevan untuk MUAT</h4>
+            <ul>
+              <li>Domainnya sama: order, gudang, pengiriman, dan uang dalam satu alur kerja tim logistik.</li>
+              <li>AI ditempel ke pekerjaan harian sebagai asisten di dalam dasbor, bukan chatbot terpisah yang harus dibuka di tab lain.</li>
+              <li>Dibangun dengan backend Go, Nuxt 4, PostgreSQL 16, Docker Compose, dan CI.</li>
+            </ul>
+          </div>
+          <div class="chips"><span class="chip">Go 1.24</span><span class="chip">Nuxt 4</span><span class="chip">PostgreSQL 16</span><span class="chip">Docker</span><span class="chip">CI</span></div>
+          <a class="case-link" href="https://github.com/eka0789/angkut" target="_blank" rel="noopener">Buka repo Angkut
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- ForgeSight -->
+      <article class="case featured reveal">
+        <div class="case-visual dark">
+          <span class="case-no">Studi kasus 02 &middot; Agent + approval</span>
+          <svg viewBox="0 0 480 330" role="img" aria-label="Diagram alur agent: pesan user, operations agent dengan 8 tools, validasi Pydantic dan approval manusia, lalu aksi dengan audit trail">
+            <defs>
+              <marker id="fr-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" fill="#93a69e" />
+              </marker>
+            </defs>
+            <rect x="18" y="16" width="444" height="298" rx="22" fill="rgba(0,0,0,.28)" stroke="rgba(255,255,255,.12)" />
+            <rect x="142" y="38" width="196" height="38" rx="11" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.2)" />
+            <text x="240" y="61.5" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11.5" font-weight="600" fill="#f4f0e6">Pesan / tugas user</text>
+            <line x1="240" y1="76" x2="240" y2="99" stroke="#93a69e" stroke-width="1.6" marker-end="url(#fr-arrow)" />
+            <rect x="104" y="103" width="272" height="44" rx="12" fill="#16483d" stroke="#2f7262" />
+            <text x="240" y="129.5" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="700" fill="#f4f0e6">Operations agent &middot; 8 tools</text>
+            <line x1="166" y1="147" x2="126" y2="173" stroke="#93a69e" stroke-width="1.6" marker-end="url(#fr-arrow)" />
+            <line x1="314" y1="147" x2="354" y2="173" stroke="#93a69e" stroke-width="1.6" marker-end="url(#fr-arrow)" />
+            <rect x="28" y="177" width="200" height="54" rx="12" fill="rgba(217,242,124,.08)" stroke="rgba(217,242,124,.45)" />
+            <text x="128" y="199" text-anchor="middle" font-family="'Cascadia Mono','SF Mono',Consolas,monospace" font-size="9" letter-spacing="1.6" fill="#d9f27c">TOOL CALL</text>
+            <text x="128" y="217" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11.5" font-weight="600" fill="#f4f0e6">skema Pydantic</text>
+            <rect x="252" y="177" width="200" height="54" rx="12" fill="rgba(244,201,93,.14)" stroke="#f4c95d" />
+            <text x="352" y="199" text-anchor="middle" font-family="'Cascadia Mono','SF Mono',Consolas,monospace" font-size="9" letter-spacing="1.4" fill="#f4c95d">APPROVAL MANUSIA</text>
+            <text x="352" y="217" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11.5" font-weight="600" fill="#f4f0e6">aksi sensitif menunggu</text>
+            <line x1="128" y1="231" x2="166" y2="253" stroke="#93a69e" stroke-width="1.6" marker-end="url(#fr-arrow)" />
+            <line x1="352" y1="231" x2="314" y2="253" stroke="#93a69e" stroke-width="1.6" marker-end="url(#fr-arrow)" />
+            <rect x="102" y="256" width="276" height="38" rx="11" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.2)" />
+            <text x="240" y="279.5" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="11.5" font-weight="600" fill="#f4f0e6">Aksi tervalidasi + audit trail</text>
+          </svg>
+        </div>
+        <div class="case-body">
+          <span class="case-tag">Platform AI &middot; FastAPI + pgvector</span>
+          <h3>ForgeSight AI — Operations Agent dengan approval gate</h3>
+          <p class="case-intro">Platform AI manufaktur: computer vision, prediksi kegagalan mesin, Knowledge AI berbasis RAG, dan operations agent yang memanggil 8 tools untuk menjawab pertanyaan serta menyiapkan tindakan.</p>
+          <div class="case-rel">
+            <h4>Kenapa relevan untuk MUAT</h4>
+            <ul>
+              <li>Setiap tool punya skema Pydantic; aksi sensitif seperti maintenance request menunggu persetujuan manusia dan tercatat di audit trail.</li>
+              <li>State graph bergaya LangGraph. Tanpa API key, platform memakai adapter lokal deterministik yang diberi label jelas, bukan output palsu.</li>
+              <li>49 tes pytest mencakup auth, RBAC, lintas tenant, pipeline RAG, agent, dan approval.</li>
+            </ul>
+          </div>
+          <div class="chips"><span class="chip">FastAPI</span><span class="chip">Pydantic</span><span class="chip">PostgreSQL + pgvector</span><span class="chip">Redis</span><span class="chip">Docker</span><span class="chip">49 tes</span></div>
+          <a class="case-link" href="https://github.com/eka0789/forgesight-ai" target="_blank" rel="noopener">Buka repo ForgeSight AI
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <!-- four supporting projects -->
+    <div class="small-grid">
+      <article class="mini-card reveal">
+        <div class="mini-top"><span class="cat">Agent workspace</span><span>101 tes</span></div>
+        <h3>DevFlow AI</h3>
+        <p>Ruang kerja AI untuk tim engineering: 7 agen perencanaan menyusun PRD dan backlog, mengeksekusi kode di container Docker terisolasi, lalu membuka draft PR.</p>
+        <ul>
+          <li>Usulan agen selalu disimpan sebagai draft dan butuh persetujuan sebelum menyentuh data asli.</li>
+          <li>Merge selalu butuh konfirmasi manusia; tes dijalankan sebelum draft PR dibuat.</li>
+        </ul>
+        <div class="chips"><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Docker</span></div>
+        <a class="case-link" href="https://github.com/eka0789/devflow-ai" target="_blank" rel="noopener">Buka repo
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+
+      <article class="mini-card reveal d1">
+        <div class="mini-top"><span class="cat">Customer support</span><span>Spesifikasi + kerangka</span></div>
+        <h3>SupportAI</h3>
+        <p>Arsitektur platform customer support AI: tiket multi-channel, balasan otomatis, knowledge base RAG, dan serah terima ke agen manusia saat AI tidak yakin.</p>
+        <ul>
+          <li>Spesifikasi teknis memakai LangGraph 0.2.45, FastAPI, Pydantic 2.9, PostgreSQL + pgvector, Redis.</li>
+          <li>Repo berisi spesifikasi dan kerangka monorepo. Layanan AI-nya belum diimplementasikan penuh.</li>
+        </ul>
+        <div class="chips"><span class="chip">LangGraph (spec)</span><span class="chip">FastAPI</span><span class="chip">pgvector</span></div>
+        <a class="case-link" href="https://github.com/eka0789/customer-support-platform" target="_blank" rel="noopener">Buka repo
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+
+      <article class="mini-card reveal">
+        <div class="mini-top"><span class="cat">RAG &middot; document AI</span><span>FastAPI + pgvector</span></div>
+        <h3>MeetWise AI</h3>
+        <p>Mengubah transkrip rapat menjadi ringkasan keputusan dan daftar action item lewat pipeline RAG.</p>
+        <ul>
+          <li>Endpoint FastAPI, skema Pydantic untuk ringkasan, dan Dockerfile siap jalan.</li>
+          <li>Vector store di Supabase pgvector; skema database disertakan di repo.</li>
+        </ul>
+        <div class="chips"><span class="chip">FastAPI</span><span class="chip">Supabase pgvector</span><span class="chip">Pydantic</span></div>
+        <a class="case-link" href="https://github.com/eka0789/meetwise-ai" target="_blank" rel="noopener">Buka repo
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+
+      <article class="mini-card reveal d1">
+        <div class="mini-top"><span class="cat">Voice assistant</span><span>93 tes</span></div>
+        <h3>NARA Voice</h3>
+        <p>Asisten suara Android dwibahasa Indonesia &amp; Inggris: membuka aplikasi, menyiapkan pesan, dan menjalankan alur multi-langkah dengan laporan jujur soal apa yang berhasil.</p>
+        <ul>
+          <li>NLU offline deterministik; jika ragu, bertanya balik, tidak menebak.</li>
+          <li>Risk engine meminta konfirmasi untuk aksi berisiko tinggi; fallback ke NLU lokal saat cloud AI tidak tersedia.</li>
+        </ul>
+        <div class="chips"><span class="chip">Dart / Flutter</span><span class="chip">Android</span><span class="chip">NLU dwibahasa</span></div>
+        <a class="case-link" href="https://github.com/eka0789/nara-voice" target="_blank" rel="noopener">Buka repo
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+    </div>
+
+    <p class="more-line reveal">Masih ada proyek publik lain yang relevan: <a href="https://github.com/eka0789/industrialvision-ai-platform" target="_blank" rel="noopener">IndustrialVision AI</a> (FastAPI + PostgreSQL, 235 tes), <a href="https://github.com/eka0789/localdeploy" target="_blank" rel="noopener">LocalDeploy</a> (PaaS self-hosted, Docker + Traefik), <a href="https://github.com/eka0789/be-ai-project" target="_blank" rel="noopener">be-ai-project</a> (FastAPI + Celery + ChromaDB), <a href="https://github.com/eka0789/FluentlyAI" target="_blank" rel="noopener">FluentlyAI</a> (aplikasi Android Kotlin).</p>
+  </div>
+</section>
+
+<!-- ============ how i work ============ -->
+<section class="section" id="cara-kerja">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">03 &mdash; Cara saya bekerja</span>
+      <h2 class="h2">Dari keluhan user sampai fitur yang bisa dipercaya.</h2>
+      <p class="section-lead">Urutan kerja yang saya pakai di proyek-proyek di atas, disesuaikan dengan cara MUAT membangun produk: dekat dengan user, mengirim cepat, tapi tidak mengambil risiko yang tidak perlu.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal">
+        <span class="step-num">01</span>
+        <h3>Duduk bareng user</h3>
+        <p>Wawancara singkat dan lihat layar mereka bekerja. Catat langkah yang paling sering diulang, paling membosankan, dan paling mahal kalau salah.</p>
+      </div>
+      <div class="step reveal d1">
+        <span class="step-num">02</span>
+        <h3>Pilih bentuk paling sederhana</h3>
+        <p>Kalau aturan atau form biasa sudah cukup, jangan pakai agent. Agent baru layak dipakai saat input tidak terstruktur atau langkahnya bercabang.</p>
+      </div>
+      <div class="step reveal d2">
+        <span class="step-num">03</span>
+        <h3>Kontrak data dulu</h3>
+        <p>Skema Pydantic untuk input dan output LLM. Hasil yang tidak valid diperbaiki atau ditanyakan ke user, tidak pernah diteruskan diam-diam ke database.</p>
+      </div>
+      <div class="step reveal d3">
+        <span class="step-num">04</span>
+        <h3>Rakit alur, pasang gerbang</h3>
+        <p>State graph, tool calling ke API FastAPI, aturan bisnis, lalu gerbang persetujuan manusia untuk order, pembayaran, atau pesan keluar.</p>
+      </div>
+      <div class="step reveal d4">
+        <span class="step-num">05</span>
+        <h3>Ukur, lalu iterasi</h3>
+        <p>Set evaluasi, error rate, latensi, dan biaya per request. Kualitas AI dipantau di produksi, bukan ditebak setelah rilis.</p>
+      </div>
+    </div>
+
+    <div class="principles reveal" aria-label="Prinsip kerja">
+      <span class="plabel">Prinsip</span>
+      <span class="principle">Sederhana sebelum pintar</span>
+      <span class="principle">Validasi sebelum aksi</span>
+      <span class="principle">Manusia sebelum uang, pesanan, atau pesan keluar</span>
+      <span class="principle">Ukur, jangan tebak</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 30-60-90 plan ============ -->
+<section class="section dark" id="rencana">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">04 &mdash; Rencana 30&ndash;60&ndash;90 hari</span>
+      <h2 class="h2">Kalau saya bergabung, 90 hari pertama terlihat seperti ini.</h2>
+      <p class="section-lead">Targetnya satu: fitur AI yang dipakai tim setiap hari, bisa dijelaskan ke orang non-teknis, dan tidak menambah risiko baru ke operasi MUAT.</p>
+    </div>
+
+    <div class="days">
+      <div class="day reveal">
+        <div class="day-label"><span>Hari 1&ndash;30</span><span>Dengar &amp; petakan</span></div>
+        <div class="day-bar"><i style="width:33%"></i></div>
+        <h3>Duduk di samping tim operasional</h3>
+        <p>Ikut alur order, CS, gudang, sampai penagihan. Cari satu masalah yang cukup sering, cukup mahal, dan cukup jelas ukurannya.</p>
+        <p><strong>Output:</strong> peta alur kerja, daftar kandidat use case, dan satu pilihan dengan risiko terkecil.</p>
+      </div>
+      <div class="day reveal d1">
+        <div class="day-label"><span>Hari 31&ndash;60</span><span>Kirim fitur pertama</span></div>
+        <div class="day-bar"><i style="width:66%"></i></div>
+        <h3>Rilis satu alur AI end-to-end</h3>
+        <p>API FastAPI, kontrak Pydantic, integrasi LLM dan tool, validasi, gerbang approval manusia, plus set evaluasi awal.</p>
+        <p><strong>Output:</strong> fitur yang dipakai user, dengan angka sebelum dan sesudah untuk dibandingkan.</p>
+      </div>
+      <div class="day reveal d2">
+        <div class="day-label"><span>Hari 61&ndash;90</span><span>Buat bisa dipercaya</span></div>
+        <div class="day-bar"><i style="width:100%"></i></div>
+        <h3>Pantau, dokumentasikan, perluas</h3>
+        <p>Lacak kualitas jawaban, error, latensi, dan biaya per request. Tulis dokumentasi yang bisa dipakai engineer berikutnya.</p>
+        <p><strong>Output:</strong> dashboard evaluasi dan rencana iterasi. Model open-source diuji hanya jika privasi, biaya, atau kontrol memang menuntut.</p>
+      </div>
+    </div>
+
+    <p class="day-cta reveal"><strong>Kursi kemudi tetap di tangan manusia.</strong> Untuk order, pembayaran, dan pesan keluar, AI menyiapkan draft dan bukti; keputusan akhirnya tetap di tim MUAT.</p>
+  </div>
+</section>
+
+<!-- ============ honesty ============ -->
+<section class="section" id="jujur">
+  <div class="wrap">
+    <div class="honest reveal">
+      <div>
+        <span class="kicker">05 &mdash; Catatan jujur</span>
+        <h2 class="honest-title">Saya lebih suka jujur daripada terdengar sempurna.</h2>
+        <p>Beberapa poin nice-to-have di lowongan belum punya bukti publik di repo saya. Saya tidak mengklaimnya. Kalau MUAT butuh itu sejak hari pertama, saya akan jujur soal kurva belajarnya.</p>
+        <p>Yang saya bawa: fondasi engineering yang sudah terbukti di proyek nyata, kebiasaan menulis tes dan dokumentasi, dan kecepatan belajar lewat pengiriman.</p>
+        <p class="honest-sign">“Kalau aturan sederhana sudah cukup, saya akan bilang. Agent hanya dipakai kalau memang perlu.”</p>
+      </div>
+      <div class="honest-lists">
+        <div class="honest-list no">
+          <h4>Belum ada bukti publik</h4>
+          <ul>
+            <li>Fine-tuning LoRA/QLoRA dan menyiapkan data latih</li>
+            <li>Menjalankan model open-source dengan Ollama atau vLLM di server GPU</li>
+            <li>Monitoring LLM dengan Langfuse atau LangSmith</li>
+            <li>OCR dokumen (invoice, PDF, scan) di produksi</li>
+          </ul>
+        </div>
+        <div class="honest-list yes">
+          <h4>Sudah saya kerjakan</h4>
+          <ul>
+            <li>Python, FastAPI, Pydantic, PostgreSQL, Docker, Git</li>
+            <li>Agent multi-step + tool calling dengan gerbang approval manusia</li>
+            <li>RAG dengan pgvector, sitasi, dan pertahanan prompt injection</li>
+            <li>Integrasi API LLM dan fallback deterministik saat tidak tersedia</li>
+            <li>Menulis tes otomatis dan dokumentasi arsitektur</li>
+            <li>Menerjemahkan masalah user jadi alur yang sederhana</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ contact ============ -->
+<section class="contact" id="kontak">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal">
+        <span class="kicker">06 &mdash; Kontak</span>
+        <h2>Ada masalah logistik yang menurut Anda <em>cocok dibantu AI?</em></h2>
+        <p class="contact-copy">Saya terbuka untuk ngobrol soal peran AI Engineer di MUAT, produk yang sedang dibangun, atau satu use case yang sedang Anda pikirkan. Tidak harus langsung bicara kontrak.</p>
+        <div class="contact-cta">
+          <a class="btn btn-lime" href="mailto:eka0789@gmail.com?subject=AI%20Engineer%20%E2%80%94%20Eka%20Prasetyo">Kirim email
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4h11v8h-11zM2.5 4.5 8 9l5.5-4.5"/></svg>
+          </a>
+          <a class="btn btn-outline" href="cover-letter.html">Baca surat lamaran</a>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="contact-links">
+          <a href="mailto:eka0789@gmail.com"><span class="cl-label">Email</span><span class="cl-value">eka0789@gmail.com</span></a>
+          <a href="https://linkedin.com/in/eka-prasetyo" target="_blank" rel="noopener"><span class="cl-label">LinkedIn</span><span class="cl-value">linkedin.com/in/eka-prasetyo</span></a>
+          <a href="https://github.com/eka0789" target="_blank" rel="noopener"><span class="cl-label">GitHub</span><span class="cl-value">github.com/eka0789</span></a>
+          <a href="cv.html"><span class="cl-label">CV</span><span class="cl-value">Buka versi cetak / PDF</span></a>
+          <a href="cover-letter.html"><span class="cl-label">Surat lamaran</span><span class="cl-value">English &amp; Bahasa Indonesia</span></a>
+        </div>
+        <p class="contact-note">Lowongan: AI Engineer, PT. MUAT LOGISTIK INDONESIA &middot; Jakarta Barat &middot; Desember 2026</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ footer ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <span>&copy; <span data-year>2026</span> Eka Prasetyo &middot; Dibuat untuk lamaran AI Engineer di PT. MUAT LOGISTIK INDONESIA.</span>
+    <span>Tidak berafiliasi dengan MUAT &middot; <a href="#top" class="top-link">Kembali ke atas &uarr;</a></span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

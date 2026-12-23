@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CV — Eka Prasetyo · AI Engineer</title>
+<meta name="description" content="CV Eka Prasetyo untuk posisi AI Engineer: Python, FastAPI, Pydantic, PostgreSQL + pgvector, agent multi-step, RAG, dan gerbang persetujuan manusia." />
+<meta name="theme-color" content="#14181b" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/fonts.css" />
+<link rel="stylesheet" href="assets/print.css" />
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <a class="back" href="index.html">&larr; Portfolio</a>
+  <span class="tb-note">A4 &middot; 2 halaman &middot; pilih &ldquo;Save as PDF&rdquo; lalu aktifkan Background graphics</span>
+  <div class="tb-actions">
+    <a class="btn btn-ghost" href="cover-letter.html">Surat lamaran</a>
+    <button class="btn btn-orange" type="button" onclick="window.print()">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6V2h8v4M4 12H2V6h12v6h-2M4 10h8v4H4z"/></svg>
+      Cetak / simpan PDF
+    </button>
+  </div>
+</div>
+
+<main class="sheet" aria-label="Curriculum Vitae Eka Prasetyo">
+
+  <header class="cv-head">
+    <div>
+      <h1 class="cv-name">EKA PRASETYO</h1>
+      <p class="cv-role">AI Engineer &middot; Fullstack Developer</p>
+    </div>
+    <div class="cv-contact">
+      <span>Indonesia</span>
+      <a href="mailto:eka0789@gmail.com">eka0789@gmail.com</a>
+      <a href="https://linkedin.com/in/eka-prasetyo" target="_blank" rel="noopener">linkedin.com/in/eka-prasetyo</a>
+      <a href="https://github.com/eka0789" target="_blank" rel="noopener">github.com/eka0789</a>
+      <a href="https://eka0789.github.io/muat-ai-engineer-application/" target="_blank" rel="noopener">eka0789.github.io/muat-ai-engineer-application</a>
+    </div>
+  </header>
+  <div class="rule" aria-hidden="true"></div>
+
+  <section aria-labelledby="sec-profil">
+    <h2 class="cv-sec" id="sec-profil">Profil</h2>
+    <p class="summary">Fullstack &amp; AI engineer dengan <strong>70+ repositori</strong> publik dan privat. Saya membangun fitur AI end-to-end: API <strong>FastAPI</strong>, kontrak <strong>Pydantic</strong>, <strong>agent multi-step dengan tool calling</strong>, <strong>RAG di PostgreSQL/pgvector</strong>, dan <strong>gerbang persetujuan manusia</strong> untuk aksi berisiko seperti order, pesanan sensitif, dan pesan keluar. Domain yang sudah saya garap: logistik, operasi manufaktur, customer support, dan asisten konsumen di Android. Saya suka mulai dari masalah user, memilih solusi paling sederhana, lalu mengukur kualitas, biaya, dan latensi sebelum memperbesar cakupan.</p>
+  </section>
+
+  <section aria-labelledby="sec-skill">
+    <h2 class="cv-sec" id="sec-skill">Keahlian</h2>
+    <dl style="margin:0">
+      <div class="skill-row"><dt>Bahasa</dt><dd>Python, TypeScript, Go, Dart, SQL</dd></div>
+      <div class="skill-row"><dt>Backend</dt><dd>FastAPI, Pydantic v2, REST API, Celery, WebSocket, Node.js</dd></div>
+      <div class="skill-row"><dt>AI / LLM</dt><dd>State graph bergaya LangGraph, tool calling, structured output, RAG, pgvector, prompt design, evaluasi &amp; fallback deterministik, API OpenAI-compatible</dd></div>
+      <div class="skill-row"><dt>Data</dt><dd>PostgreSQL, pgvector, Redis, Supabase, SQLite, MySQL, ChromaDB</dd></div>
+      <div class="skill-row"><dt>Infra</dt><dd>Docker, Docker Compose, Git, CI GitHub Actions, Traefik, Cloudflare Tunnel, Prometheus/Grafana, MLflow</dd></div>
+      <div class="skill-row"><dt>Sedang diperdalam</dt><dd>Fine-tuning LoRA/QLoRA, Ollama/vLLM di server GPU, OCR dokumen, monitoring LLM (Langfuse/LangSmith)</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="sec-proyek">
+    <h2 class="cv-sec" id="sec-proyek">Proyek AI pilihan</h2>
+
+    <article class="cv-proj">
+      <div class="cv-proj-head">
+        <h3>Angkut — Intelligent Logistics OS <span>&middot; Logistics &amp; AI Assistant</span></h3>
+        <span class="cv-proj-meta">Go &middot; Nuxt 4 &middot; PostgreSQL 16 &middot; Docker</span>
+      </div>
+      <ul>
+        <li>Platform logistik untuk bisnis Indonesia: pengiriman multi-kurir, COD &amp; buku besar, inventori multi-gudang, pelacakan publik, dan <strong>asisten AI yang menjawab dari data organisasi sendiri</strong>.</li>
+        <li>Backend Go, frontend Nuxt 4, PostgreSQL 16, Docker Compose, dan pipeline CI. <a href="https://github.com/eka0789/angkut" target="_blank" rel="noopener">github.com/eka0789/angkut</a></li>
+      </ul>
+    </article>
+
+    <article class="cv-proj">
+      <div class="cv-proj-head">
+        <h3>ForgeSight AI — Operations Agent, RAG &amp; MLOps <span>&middot; Platform AI manufaktur</span></h3>
+        <span class="cv-proj-meta">FastAPI &middot; Pydantic &middot; PostgreSQL + pgvector &middot; Redis</span>
+      </div>
+      <ul>
+        <li><strong>Operations agent dengan 8 tools</strong> dan state graph bergaya LangGraph; setiap tool punya skema Pydantic, aksi sensitif seperti maintenance request menunggu <strong>persetujuan manusia</strong>, dan seluruh eksekusi tercatat di audit trail.</li>
+        <li><strong>Knowledge AI:</strong> hybrid search vektor + keyword (RRF), jawaban dengan sitasi, pertahanan prompt injection. Tanpa API key, platform memakai adapter lokal deterministik yang diberi label jelas.</li>
+        <li><strong>49 tes pytest</strong> mencakup auth, RBAC, lintas tenant, pipeline RAG, agent, dan approval. Docker Compose untuk API, web, Postgres, Redis, MinIO, MLflow, Prometheus, Grafana. <a href="https://github.com/eka0789/forgesight-ai" target="_blank" rel="noopener">github.com/eka0789/forgesight-ai</a></li>
+      </ul>
+    </article>
+
+    <article class="cv-proj">
+      <div class="cv-proj-head">
+        <h3>DevFlow AI — Multi-agent Engineering Workspace</h3>
+        <span class="cv-proj-meta">TypeScript &middot; React &middot; Node.js &middot; Docker &middot; 101 tes</span>
+      </div>
+      <ul>
+        <li><strong>7 agen perencanaan</strong> (PM, Architect, Scrum Master, Developer, Reviewer, QA, Tech Writer) menyusun PRD dan backlog multi-step; semua usulan disimpan sebagai <strong>draft yang menunggu persetujuan</strong> sebelum menyentuh data asli.</li>
+        <li>Eksekusi kode AI di <strong>container Docker terisolasi</strong> (network-disabled, read-only rootfs), membuat draft PR lebih dulu, dan selalu butuh konfirmasi manusia untuk merge. <a href="https://github.com/eka0789/devflow-ai" target="_blank" rel="noopener">github.com/eka0789/devflow-ai</a></li>
+      </ul>
+    </article>
+
+    <article class="cv-proj">
+      <div class="cv-proj-head">
+        <h3>MeetWise AI — RAG Meeting Summarizer</h3>
+        <span class="cv-proj-meta">FastAPI &middot; Supabase pgvector &middot; Pydantic &middot; Docker</span>
+      </div>
+      <ul>
+        <li>Pipeline RAG yang mengubah transkrip rapat menjadi ringkasan keputusan dan daftar action item; endpoint FastAPI, skema Pydantic, Dockerfile, dan skema database pgvector. <a href="https://github.com/eka0789/meetwise-ai" target="_blank" rel="noopener">github.com/eka0789/meetwise-ai</a></li>
+      </ul>
+    </article>
+
+  </section>
+
+  <div class="page-break" aria-hidden="true"></div>
+
+  <p class="also"><strong>Proyek publik lain:</strong> <strong>SupportAI</strong> (spesifikasi arsitektur LangGraph 0.2.45 + FastAPI + Pydantic + pgvector, masih berupa spesifikasi dan kerangka), <strong>NARA Voice</strong> (asisten suara Android dwibahasa, 93 tes, risk engine untuk aksi berisiko tinggi), <strong>IndustrialVision AI</strong> (FastAPI + PostgreSQL 16, 235 tes), <strong>LocalDeploy</strong> (PaaS self-hosted: Docker, Traefik, Cloudflare Tunnel), <strong>FluentlyAI</strong> (aplikasi Android Kotlin, rilis APK), <strong>be-ai-project</strong> (FastAPI + Celery + ChromaDB).</p>
+
+  <section aria-labelledby="sec-cara">
+    <h2 class="cv-sec" id="sec-cara">Cara saya bekerja</h2>
+    <div class="work-grid">
+      <div class="work-item"><b>01</b><h4>Dengar user</h4><p>Wawancara dan observasi layar kerja. Cari langkah yang sering diulang dan mahal kalau salah.</p></div>
+      <div class="work-item"><b>02</b><h4>Pilih yang sederhana</h4><p>Kalau aturan atau form cukup, tidak perlu agent. Agent untuk input tak terstruktur atau alur bercabang.</p></div>
+      <div class="work-item"><b>03</b><h4>Kontrak data dulu</h4><p>Skema Pydantic untuk input dan output LLM. Output tidak valid diperbaiki atau ditanyakan, tidak diteruskan.</p></div>
+      <div class="work-item"><b>04</b><h4>Rakit + gerbang</h4><p>State graph, tool calling ke API, aturan bisnis, dan approval manusia untuk order, pembayaran, pesan keluar.</p></div>
+      <div class="work-item"><b>05</b><h4>Ukur &amp; iterasi</h4><p>Set evaluasi, error rate, latensi, biaya per request. Kualitas AI dipantau di produksi, bukan ditebak.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sec-rencana">
+    <h2 class="cv-sec" id="sec-rencana">Rencana 90 hari pertama di MUAT</h2>
+    <div class="plan-grid">
+      <div class="plan-card"><div class="ph">Hari 1&ndash;30 &middot; Dengar &amp; petakan</div><h4>Duduk di samping tim operasional</h4><p>Ikut alur order, CS, gudang, sampai penagihan. Pilih satu use case dengan nilai jelas dan risiko terkecil.</p></div>
+      <div class="plan-card"><div class="ph">Hari 31&ndash;60 &middot; Kirim fitur pertama</div><h4>Satu alur AI end-to-end</h4><p>API FastAPI, kontrak Pydantic, integrasi LLM dan tools, approval manusia, plus set evaluasi awal.</p></div>
+      <div class="plan-card"><div class="ph">Hari 61&ndash;90 &middot; Pantau &amp; perluas</div><h4>Jadikan bisa dipercaya</h4><p>Lacak kualitas, error, latensi, dan biaya per request. Dokumentasikan. Uji model open-source hanya jika privasi, biaya, atau kontrol menuntut.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sec-kontribusi">
+    <h2 class="cv-sec" id="sec-kontribusi">Kontribusi &amp; mentoring</h2>
+    <div class="two-col">
+      <ul class="cv-list">
+        <li><strong>Builder open-source:</strong> 70+ repositori publik dan privat mencakup AI, logistik, mobile, dan DevOps.</li>
+        <li><strong>Mentor coding bootcamp:</strong> membimbing developer pemula di fullstack web, mobile, dan praktik engineering sehari-hari.</li>
+      </ul>
+      <ul class="cv-list">
+        <li><strong>Tech educator:</strong> berbagi catatan teknis dan workshop seputar AI agent, arsitektur, dan otomasi alur kerja.</li>
+        <li><strong>Prinsip:</strong> sederhana sebelum pintar, validasi sebelum aksi, manusia sebelum uang, pesanan, atau pesan keluar.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="cv-foot">
+    <span>Portofolio &amp; bukti kerja: <a href="https://eka0789.github.io/muat-ai-engineer-application/" target="_blank" rel="noopener">eka0789.github.io/muat-ai-engineer-application</a></span>
+    <span>Eka Prasetyo &middot; AI Engineer &middot; 2026</span>
+  </footer>
+
+</main>
+</body>
+</html>
